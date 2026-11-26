@@ -1,6 +1,6 @@
 {
   "name": "ios-engineering-kit",
-  "version": "0.1.0-rc.1",
+  "version": "0.1.0",
   "description": "Project-pinned rules for iOS development, code review and verification.",
   "skills": "./skills/",
   "onboardingSkill": "./skills/ios-engineering-kit/SKILL.md",
