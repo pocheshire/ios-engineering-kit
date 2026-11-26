@@ -1,0 +1,42 @@
+name: Fixture
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+packages:
+  FixtureLibrary:
+    path: .
+targets:
+  Fixture:
+    type: application
+    platform: iOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: example.ioskit.fixture
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "6.0"
+    dependencies:
+      - package: FixtureLibrary
+        product: FixtureResources
+      - package: FixtureLibrary
+        product: FixtureClient
+  FixtureUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: Fixture
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: example.ioskit.fixture.tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "6.0"
+schemes:
+  Fixture:
+    build:
+      targets:
+        Fixture: all
+    test:
+      targets:
+        - FixtureUITests

@@ -1,0 +1,1 @@
+{"testNodes":[{"nodeType":"Test Plan","children":[{"nodeType":"Test Suite","children":[{"nodeType":"Test Case","nodeIdentifier":"FixtureUITests/testVisible()","result":"Passed"}]}]}]}

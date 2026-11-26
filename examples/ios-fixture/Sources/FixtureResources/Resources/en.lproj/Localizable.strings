@@ -1,0 +1,7 @@
+"shelf.title" = "Reading shelf";
+"shelf.placeholder" = "Enter a reader name";
+"shelf.error.service" = "The shelf is unavailable.";
+"shelf.accessibility.name" = "Reader name";
+"shelf.accessibility.hint" = "Names the owner of the shelf.";
+"shelf.accessibility.value" = "No reader selected";
+"shelf.accessibility.unloaded" = "Shelf loading stopped.";

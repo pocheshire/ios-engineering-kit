@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS Engineering Kit"
+  short_description: "Set up and use pinned Swift and iOS rules"
+  default_prompt: "Use $ios-engineering-kit to connect this project to the iOS rules and show the applicable checks."

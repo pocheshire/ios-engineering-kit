@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ios-engineering-kit",
+  "version": "0.1.0-rc.1",
+  "description": "Project-pinned rules for iOS development, code review and verification.",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/ios-engineering-kit/SKILL.md",
+      "interface": {
+        "displayName": "iOS Engineering Kit",
+        "shortDescription": "Write, review and verify Swift and iOS changes"
+      }
+    }
+  },
+  "license": "MIT"
+}

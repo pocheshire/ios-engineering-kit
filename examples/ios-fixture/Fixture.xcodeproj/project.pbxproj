@@ -1,0 +1,432 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3EC99EF89735723F7BD4E979 /* FixtureUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ADB162D30C9AD80CA4E4029 /* FixtureUITests.swift */; };
+		6F8A6121748FBDBF4F4A59FE /* ShelfApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 497E8C5179BABCCEA179DD0F /* ShelfApp.swift */; };
+		775781C1F16D01C6DAA3E178 /* FixtureClient in Frameworks */ = {isa = PBXBuildFile; productRef = D08DFA29A76F7C54AC5C3C34 /* FixtureClient */; };
+		80EEC4752D7293A29B4D4E08 /* FixtureResources in Frameworks */ = {isa = PBXBuildFile; productRef = 820E7DA425D5E7DE68011EA8 /* FixtureResources */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C8D12F11C949DA3DA4CD80D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DB14DC01466984ECC77BBDE1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0C0AA918967275D81CB427B8;
+			remoteInfo = Fixture;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03F23D4B7AB150ECD63105C7 /* Fixture.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Fixture.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		114684E898BD00843EFCB380 /* ios-fixture */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "ios-fixture"; path = .; sourceTree = SOURCE_ROOT; };
+		3148B5BB1C3788BBBB61327B /* FixtureUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FixtureUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		497E8C5179BABCCEA179DD0F /* ShelfApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShelfApp.swift; sourceTree = "<group>"; };
+		5ADB162D30C9AD80CA4E4029 /* FixtureUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FixtureUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7A52BDF72AFD89027BC7FDC6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80EEC4752D7293A29B4D4E08 /* FixtureResources in Frameworks */,
+				775781C1F16D01C6DAA3E178 /* FixtureClient in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0551016391B672CA5BCF4DBC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				03F23D4B7AB150ECD63105C7 /* Fixture.app */,
+				3148B5BB1C3788BBBB61327B /* FixtureUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		099ABD0406E3A82DE6BBE14E = {
+			isa = PBXGroup;
+			children = (
+				B435C1BA75EAFF3B1C18638B /* App */,
+				91F8189B2153E60A8625A06B /* Packages */,
+				8BDB4382F72E3D5440FA0FB6 /* UITests */,
+				0551016391B672CA5BCF4DBC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8BDB4382F72E3D5440FA0FB6 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				5ADB162D30C9AD80CA4E4029 /* FixtureUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		91F8189B2153E60A8625A06B /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				114684E898BD00843EFCB380 /* ios-fixture */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		B435C1BA75EAFF3B1C18638B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				497E8C5179BABCCEA179DD0F /* ShelfApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0C0AA918967275D81CB427B8 /* Fixture */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E7FCA60FDB9F3F011356AF6 /* Build configuration list for PBXNativeTarget "Fixture" */;
+			buildPhases = (
+				0172B35BEA2B66BC75CA0752 /* Sources */,
+				7A52BDF72AFD89027BC7FDC6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fixture;
+			packageProductDependencies = (
+				820E7DA425D5E7DE68011EA8 /* FixtureResources */,
+				D08DFA29A76F7C54AC5C3C34 /* FixtureClient */,
+			);
+			productName = Fixture;
+			productReference = 03F23D4B7AB150ECD63105C7 /* Fixture.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DC8A001D8A6E86D5D7C63319 /* FixtureUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C51F7307B6BD5E6374AFF836 /* Build configuration list for PBXNativeTarget "FixtureUITests" */;
+			buildPhases = (
+				991B1CFE6AE82E61733CBF59 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA9E0D4C3CD35071E1A23083 /* PBXTargetDependency */,
+			);
+			name = FixtureUITests;
+			productName = FixtureUITests;
+			productReference = 3148B5BB1C3788BBBB61327B /* FixtureUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DB14DC01466984ECC77BBDE1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					DC8A001D8A6E86D5D7C63319 = {
+						TestTargetID = 0C0AA918967275D81CB427B8;
+					};
+				};
+			};
+			buildConfigurationList = E22670FEF4D98747CC290B8E /* Build configuration list for PBXProject "Fixture" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 099ABD0406E3A82DE6BBE14E;
+			packageReferences = (
+				9726E57D460E2F2D5DDB489A /* XCLocalSwiftPackageReference "." */,
+			);
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0C0AA918967275D81CB427B8 /* Fixture */,
+				DC8A001D8A6E86D5D7C63319 /* FixtureUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0172B35BEA2B66BC75CA0752 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F8A6121748FBDBF4F4A59FE /* ShelfApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		991B1CFE6AE82E61733CBF59 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3EC99EF89735723F7BD4E979 /* FixtureUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA9E0D4C3CD35071E1A23083 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0C0AA918967275D81CB427B8 /* Fixture */;
+			targetProxy = C8D12F11C949DA3DA4CD80D1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05064FD9EC353DCA037F7A76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		0B09E3A8EAA6E3E783ED7FA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = example.ioskit.fixture;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0F860255138A89450E8C6FF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = example.ioskit.fixture;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B73DACDD4F76B2635B07B0B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = example.ioskit.fixture.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Fixture;
+			};
+			name = Debug;
+		};
+		C7A4ABDF72FC918EAFED4C93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = example.ioskit.fixture.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Fixture;
+			};
+			name = Release;
+		};
+		E1DF3A3B81CBC0A03E771A7C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E7FCA60FDB9F3F011356AF6 /* Build configuration list for PBXNativeTarget "Fixture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F860255138A89450E8C6FF6 /* Debug */,
+				0B09E3A8EAA6E3E783ED7FA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C51F7307B6BD5E6374AFF836 /* Build configuration list for PBXNativeTarget "FixtureUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B73DACDD4F76B2635B07B0B3 /* Debug */,
+				C7A4ABDF72FC918EAFED4C93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E22670FEF4D98747CC290B8E /* Build configuration list for PBXProject "Fixture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1DF3A3B81CBC0A03E771A7C /* Debug */,
+				05064FD9EC353DCA037F7A76 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		9726E57D460E2F2D5DDB489A /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		820E7DA425D5E7DE68011EA8 /* FixtureResources */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FixtureResources;
+		};
+		D08DFA29A76F7C54AC5C3C34 /* FixtureClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FixtureClient;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = DB14DC01466984ECC77BBDE1 /* Project object */;
+}
